@@ -1,6 +1,22 @@
+
+import Header from './components/Header';
+import Footer from './components/Footer';
+import SearchBar from './components/SearchBar';
+import TaskForm from './components/TaskForm';
+import TaskList from './components/TaskList';
+import Filter from './components/Filter';
+
 function App() {
+
   return (
-    <h1>Hello React 🚀</h1>
+   <>
+   <Header />
+   <TaskForm />
+   <SearchBar />
+   <Filter />
+   <TaskList />
+   <Footer />
+   </>
   );
 }
 
